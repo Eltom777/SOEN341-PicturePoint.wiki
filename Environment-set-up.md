@@ -1,8 +1,8 @@
 # Downloads
 1. Download and install node.js
-2. Download and install Visual Studio Code
-3. Download and install Postman
-4. Browse to https://firebase.google.com/
+1. Download and install Visual Studio Code
+1. Download and install Postman
+1. Browse to https://firebase.google.com/
 
 # Firebase (Backend & Database)
 1. Click “Go to console”
