@@ -9,11 +9,11 @@ Suggested to do some research
 
 # Jan 21st 2020 - 30 mins - Liam-Thomas Flynn,Jordan Hum, Thomas Tran, Anthony Iacampo and Haocheng Yang 
 
-Decided to do a web application instead of android app
-Our team will use the react framework for the front end
-Firebase might be used 
-Task placed for everyone -> research how to start building a web application.
-Objective is to implement the three features in our backend for the first sprint
+* Decided to do a web application instead of android app
+* Our team will use the react framework for the front end
+* Firebase might be used 
+* Task placed for everyone -> research how to start building a web application.
+* Objective is to implement the three features in our backend for the first sprint
 
 # Jan 24th 2020 - 45 mins - Liam-Thomas Flynn,Jordan Hum, Thomas Tran and Anthony Iacampo
 
