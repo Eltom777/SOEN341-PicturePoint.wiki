@@ -36,3 +36,41 @@
 * Went over together on the general idea of our description and stories.
 * Reviewed and gave feedback on Anthony's objective and core features.
 
+# Sprint 2
+## Jan 31th 2020 -  1hrs
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and Haocheng Yang 
+*Discussed the idea on how to implement our project's core feature
+*All core feature will be developed in independent blocks ex: single application create for adding a picture
+* Anthony will create a generic user profile template. 
+* the user template will be used as the core block to merge all the core features
+* Objective for next meeting: start each core feature on its own branch
+
+## Feb 5th 2020 - 15mins
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and Haocheng Yang 
+* Go over what we've started 
+* Most of us started doing research
+* Anthony showed the bare bones of his profile template
+* couple of people did not post their work of github branch
+* Objective for next meeting: post everyone's progress on branches
+
+## Fed 7th 2020 - 30 mins 
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, and Anthony Iacampo - 30mins 
+* Anthony showed basic template to TA
+* Liam-Thomas Flynn showed Haocheng login page
+* Went over the objectives for the end over sprint
+* divided the work given.
+* Liam-Thomas will take care of implementing of Travis CI.
+objective: Complete or do the best your can to finish all your core features  
+
+## Fed 13th 2020 - 30 mins 
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and HaoCheng - 1hrs 
+* Merged Anthony's template for user profile
+* Went over missing task for sprint 2
+* Implemented Travis CI in our repo
+* Everyone submitted their task for sprint 3 
+* Discussed everyone's issue with their incomplete core feature
+Objective: Discuss in more detail sprint 3 in our meeting with the TA tomorrow 
+
+
+
+
