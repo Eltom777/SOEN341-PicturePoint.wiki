@@ -79,7 +79,7 @@ Objective: Discuss in more detail sprint 3 in our meeting with the TA tomorrow
 * Anthony and Thomas will try to merge the core feature of adding picture to the react front end
 *  Asked Hoecheng to finalize his signup page and prepare it for merge
 
-- Objective for next meeting - 
+### Objectives for next meeting:
 
 * the missing core features must be completed and ready for merging 
 * signup and sign must be completed and ready to be merged 
@@ -95,7 +95,7 @@ Objective: Discuss in more detail sprint 3 in our meeting with the TA tomorrow
 * MVC diagram has been created for the web application 
 * the signup and sign feature has been implemented in the master branch
 
-- Objectives for next meeting - 
+### Objectives for next meeting: 
 
 * Finish core feature like and comment
 * fix issue for posting pictures 
