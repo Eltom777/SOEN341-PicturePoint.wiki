@@ -71,6 +71,7 @@ objective: Complete or do the best your can to finish all your core features
 * Discussed everyone's issue with their incomplete core feature
 Objective: Discuss in more detail sprint 3 in our meeting with the TA tomorrow 
 
+# Sprint 3
 ## Fed 28th 2020 - 30 mins 
 ### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and HaoCheng - 30mins 
 * Went over objectives for sprint 3
