@@ -71,6 +71,35 @@ objective: Complete or do the best your can to finish all your core features
 * Discussed everyone's issue with their incomplete core feature
 Objective: Discuss in more detail sprint 3 in our meeting with the TA tomorrow 
 
+## Fed 28th 2020 - 30 mins 
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and HaoCheng - 30mins 
+* Went over objectives for sprint 3
+* Push teammates Jordan and Thomas Tran to start their core feature
+* Anthony and Thomas will try to merge the core feature of adding picture to the react front end
+*  Asked Hoecheng to finalize his signup page and prepare it for merge
+
+- Objective for next meeting - 
+
+* the missing core features must be completed and ready for merging 
+* signup and sign must be completed and ready to be merged 
+
+
+## March 5th 2020 - 2hrs mins 
+### Liam-Thomas Flynn, Jordan Hum, Thomas Tran, Anthony Iacampo and HaoCheng - 1hrs 
+* Tried to push issue #
+* none of the core features were successfully implemented our main master branch
+* the core feature of adding pictures has been implemented but it is not working.
+* The core feature of Liking and commenting pictures has not been started
+* With lack of time, prioritize obtaining rearranging repo instead of merging all core features 
+* MVC diagram has been created for the web application 
+* the signup and sign feature has been implemented in the master branch
+
+- Objectives for next meeting - 
+
+* Finish core feature like and comment
+* fix issue for posting pictures 
+* Start and finish the megring process of the two missing core features
+
 
 
 
